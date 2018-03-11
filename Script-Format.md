@@ -34,6 +34,7 @@ Sets the portrait on a particular side.
 ## Background
 Sets the background image.
 * `background|backgroundName`: Sets the background to the image found at `Assets\Resources\Backgrounds\backgroundName.png`.
+* `background|`: Sets the background to black.
 ## Link
 Links the current script to another script.
 * `link|anotherScript`: Halts execution of the current script and begins execution of the script found at `CharacterScripts\anotherScript`.
