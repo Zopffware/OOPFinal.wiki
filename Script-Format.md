@@ -55,3 +55,7 @@ prompt
 [end]
 ```
 The above code would give the player a choice between "choice1" and "choice2". It would then execute the commands associated with their choice.
+## DateCheck
+Checks for whether a date is possible with the specified character. If it is, begins the date.
+* `datecheck|characterName`
+NOTE: `characterName` must equal `Java`, `JS`, `C++`, `C#`, `HTML`, or `Python`.
